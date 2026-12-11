@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "trained_at_utc": "2026-12-11T17:16:40Z",
+  "model": "TransformedTargetRegressor(log/exp) + Pipeline(RentCleaner -> RentFeatureGenerator -> ColumnTransformer -> Ridge)",
+  "ridge_alpha": 0.1,
+  "random_state": 42,
+  "features": [
+    "year_built",
+    "floors_total",
+    "floor",
+    "rooms",
+    "total_area",
+    "living_area",
+    "kitchen_area",
+    "ceiling_height",
+    "balcony",
+    "metro_distance_m",
+    "distance_to_center_km",
+    "elevator",
+    "appliances",
+    "pets_allowed",
+    "district",
+    "house_type",
+    "renovation",
+    "furniture",
+    "parking",
+    "seller_type"
+  ],
+  "default_seller_type": "собственник",
+  "rent_anomaly_limit": 300000,
+  "dataset_rows_total": 12140,
+  "trained_on_rows": 10169,
+  "test_rows_evaluated": 1791,
+  "validation_metrics": {
+    "R2": 0.8905,
+    "MAE": 3652.5099,
+    "RMSE": 5497.2459,
+    "MedAE": 2374.44,
+    "MAPE_%": 13.5344
+  },
+  "test_metrics": {
+    "R2": 0.8878,
+    "MAE": 3729.498,
+    "RMSE": 5706.84,
+    "MedAE": 2463.9911,
+    "MAPE_%": 13.5168
+  },
+  "environment": {
+    "python": "3.12.8",
+    "scikit-learn": "1.5.1",
+    "pandas": "2.2.2",
+    "numpy": "1.26.4"
+  }
+}

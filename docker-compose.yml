@@ -1,0 +1,12 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rent-price-api
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_PATH=/app/models/best_model.joblib
+      - MODEL_INFO_PATH=/app/models/model_info.json
+    restart: unless-stopped
